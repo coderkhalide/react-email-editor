@@ -1,6 +1,6 @@
 {
   "name": "react-email-editor",
-  "version": "1.7.7",
+  "version": "1.7.8",
   "description": "Unlayer's Email Editor Component for React.js",
   "main": "dist/index.js",
   "typings": "dist/index.d.ts",
@@ -12,8 +12,8 @@
     "node": ">=10"
   },
   "scripts": {
-    "start": "tsdx watch",
-    "build": "tsdx build",
+    "start": "node init && tsdx watch",
+    "build": "node init && tsdx build",
     "test": "tsdx test",
     "test:watch": "tsdx test --watch",
     "test:coverage": "tsdx test --coverage",
